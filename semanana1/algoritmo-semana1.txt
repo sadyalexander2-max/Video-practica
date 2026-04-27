@@ -1,5 +1,0 @@
-buscar informacion
-revisar informacion
-seleccionar informacion
-organizar informacion
-publicar informacion 
